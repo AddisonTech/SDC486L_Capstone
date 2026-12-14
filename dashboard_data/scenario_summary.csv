@@ -1,0 +1,6 @@
+Scenario,Machines_flagged,Flag_rate_pct,Change_vs_baseline_pct,Avg_risk_score,Hot_high_torque_share_pct,Soft_sensor_MAE_Nm,Outside_training_range,Scenario_order
+Baseline,371,3.71,0.0,0.121,14.1,2.9385,0,1
+Scenario 1: Summer heat,809,8.09,118.0593,0.1829,59.46,3.1527,2647,2
+Scenario 2: Extended tool life,535,5.35,44.2049,0.2092,14.22,2.9572,86,3
+Scenario 3: Heavier duty mix,1171,11.71,215.6334,0.2179,17.4,6.255,46,4
+Mitigation: Replace tools at 200 min,315,3.15,-15.0943,0.081,14.1,2.9369,0,5

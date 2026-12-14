@@ -1,0 +1,7 @@
+model,accuracy,precision,recall,f1,pr_auc,task,MAE,MSE,RMSE,R2
+Logistic regression (baseline),0.969,0.875,0.1029,0.1842,0.431,Task 1 Classification,,,,
+Optimized neural network (threshold 0.92),0.9765,0.64,0.7059,0.6713,0.7275,Task 1 Classification,,,,
+"Part 3 neural network (threshold 0.50, from Part 3 report)",0.924,0.298,0.897,0.447,0.759,Task 1 Classification,,,,
+Linear regression (baseline),,,,,,Task 2 Regression,3.0239,16.2833,4.0353,0.8348
+Optimized neural network,,,,,,Task 2 Regression,3.0022,16.2106,4.0262,0.8355
+Part 3 neural network (from Part 3 report),,,,,,Task 2 Regression,3.101,16.766,4.095,0.83
